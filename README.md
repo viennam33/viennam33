@@ -16,17 +16,17 @@ Currently seeking entry-level Data Analyst and Junior Data Scientist opportuniti
 
 | Project | Key Findings & Outcomes | Tools |
 |---|---|---|
-| [A/B Testing: Conversion Rate Analysis](https://github.com/namvien94/ab-testing-conversion-analysis) | Analyzed 114,933 users, identified a 12.14% conversion lift, and detected a sample ratio mismatch requiring further investigation before deployment. | Python, SciPy, Statsmodels |
-| [Banking Transaction Analysis](https://github.com/namvien94/banking-transaction-analysis) | Built an ETL pipeline and analyzed $4.20M in transaction value to identify customer concentration, channel usage, and engagement opportunities. | Python, Pandas, NumPy |
-| [Customer Churn & Revenue Risk Analysis](https://github.com/namvien94/customer-churn-revenue-risk-analysis) | Analyzed 17K customers, identified $148K in churned monthly recurring revenue, and prioritized high-risk customer segments. | Excel, Power Query, DAX, Power BI |
-| [Uber Fare Prediction](https://github.com/namvien94/uber-fare-prediction) | Compared eight regression models and optimized LightGBM to achieve a test RMSE of 3.72. | Python, scikit-learn, XGBoost, LightGBM |
-| [Customer Retention vs. Acquisition](https://github.com/namvien94/customer-retention-vs-acquisition) | Analyzed approximately $30M in revenue and identified customer volume as the primary driver of revenue growth. | SQL, Databricks, Tableau |
-| [HR Analytics & Employee Attrition](https://github.com/namvien94/hr-analytics-employee-attrition) | Analyzed 1,470 employees and identified workforce segments associated with elevated attrition rates. | Power BI, Power Query, DAX |
+| [A/B Testing: Conversion Rate Analysis](https://github.com/viennam33/ab-testing-conversion-analysis) | Analyzed 114,933 users, identified a 12.14% conversion lift, and detected a sample ratio mismatch requiring further investigation before deployment. | Python, SciPy, Statsmodels |
+| [Banking Transaction Analysis](https://github.com/viennam33/banking-transaction-analysis) | Built an ETL pipeline and analyzed $4.20M in transaction value to identify customer concentration, channel usage, and engagement opportunities. | Python, Pandas, NumPy |
+| [Customer Churn & Revenue Risk Analysis](https://github.com/viennam33/customer-churn-revenue-risk-analysis) | Analyzed 17K customers, identified $148K in churned monthly recurring revenue, and prioritized high-risk customer segments. | Excel, Power Query, DAX, Power BI |
+| [Uber Fare Prediction](https://github.com/viennam33/uber-fare-prediction) | Compared eight regression models and optimized LightGBM to achieve a test RMSE of 3.72. | Python, scikit-learn, XGBoost, LightGBM |
+| [Customer Retention vs. Acquisition](https://github.com/viennam33/customer-retention-vs-acquisition) | Analyzed approximately $30M in revenue and identified customer volume as the primary driver of revenue growth. | SQL, Databricks, Tableau |
+| [HR Analytics & Employee Attrition](https://github.com/viennam33/hr-analytics-employee-attrition) | Analyzed 1,470 employees and identified workforce segments associated with elevated attrition rates. | Power BI, Power Query, DAX |
 
 ### Additional Projects
 
-- [Coffee Shop Sales Analysis](https://github.com/namvien94/coffee-shop-sales-analysis) — Excel dashboard analyzing approximately 149K transactions to support staffing, inventory, and sales decisions.
-- [Star Wars Audience Preference Analysis](https://github.com/namvien94/star-wars-audience-preference-analysis) — Python-based survey analysis exploring audience preferences and demographic segmentation.
+- [Coffee Shop Sales Analysis](https://github.com/viennam33/coffee-shop-sales-analysis) — Excel dashboard analyzing approximately 149K transactions to support staffing, inventory, and sales decisions.
+- [Star Wars Audience Preference Analysis](https://github.com/viennam33/star-wars-audience-preference-analysis) — Python-based survey analysis exploring audience preferences and demographic segmentation.
 
 ## Technical Skills
 
