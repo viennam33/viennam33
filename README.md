@@ -25,8 +25,11 @@ Currently seeking entry-level Data Analyst and Junior Data Scientist opportuniti
 
 ### Additional Projects
 
-- [Coffee Shop Sales Analysis](https://github.com/viennam33/coffee-shop-sales-analysis) — Excel dashboard analyzing approximately 149K transactions to support staffing, inventory, and sales decisions.
-- [Star Wars Audience Preference Analysis](https://github.com/viennam33/star-wars-audience-preference-analysis) — Python-based survey analysis exploring audience preferences and demographic segmentation.
+| Project | Finding and Recommendation | Tools |
+|---|---|---|
+| [Coffee Shop Sales Analysis](https://github.com/viennam33/coffee-shop-sales-analysis) | Customer traffic peaked from 7 to 10 a.m. across three cafés.<br>**Recommendation:** Test extra staffing during the morning rush. | Excel, PivotTables, PivotCharts |
+| [Saciva (University Clustering & Mapping)](https://namvien.netlify.app/projects/saciva.html) | Our team used DBSCAN to identify 294 U.S. university clusters and mapped local conditions for students.<br>**Recommendation:** Use the map to shortlist universities, then verify housing costs and availability. | Python, Google Colab, DBSCAN, Folium |
+| [Star Wars Audience Preference Analysis](https://github.com/viennam33/star-wars-audience-preference-analysis) | The Empire Strikes Back ranked highest, and the original trilogy was the overall favorite.<br>**Recommendation:** Test audience-specific messaging before expanding a campaign. | Python, Pandas, NumPy, Matplotlib, Jupyter Notebook |
 
 ## Technical Skills
 
