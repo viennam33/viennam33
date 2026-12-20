@@ -25,7 +25,7 @@ Currently seeking entry-level Data Analyst and Junior Data Scientist opportuniti
 <tr><td><a href="https://github.com/viennam33/uber-fare-prediction">Uber Fare Prediction</a></td><td>Tuned LightGBM had the lowest test RMSE ($3.72) of eight models.<br><strong>Recommendation:</strong> Use predicted fares as a pricing benchmark, then test whether adjustments improve revenue.</td><td>Python, scikit-learn, XGBoost, LightGBM</td></tr>
 </tbody>
 <tbody>
-<tr><th colspan="3" scope="rowgroup" align="left">&nbsp;<br><a name="additional-projects"></a>Additional Projects<br>&nbsp;</th></tr>
+<tr><th colspan="3" scope="rowgroup" align="left"><a name="additional-projects"></a>Additional Projects</th></tr>
 <tr><td><a href="https://github.com/viennam33/coffee-shop-sales-analysis">Coffee Shop Sales Analysis</a></td><td>Customer traffic peaked from 7 to 10 a.m. across three cafés.<br><strong>Recommendation:</strong> Test extra staffing during the morning rush.</td><td>Excel, PivotTables, PivotCharts</td></tr>
 <tr><td><a href="https://namvien.netlify.app/projects/saciva.html">Saciva (University Clustering &amp; Mapping)</a></td><td>Our team used DBSCAN to identify 294 U.S. university clusters and mapped local conditions for students.<br><strong>Recommendation:</strong> Use the map to shortlist universities, then verify housing costs and availability.</td><td>Python, Google Colab, DBSCAN, Folium</td></tr>
 <tr><td><a href="https://github.com/viennam33/star-wars-audience-preference-analysis">Star Wars Audience Preference Analysis</a></td><td>The Empire Strikes Back ranked highest, and the original trilogy was the overall favorite.<br><strong>Recommendation:</strong> Test audience-specific messaging before expanding a campaign.</td><td>Python, Pandas, NumPy, Matplotlib, Jupyter Notebook</td></tr>
@@ -47,8 +47,11 @@ Currently seeking entry-level Data Analyst and Junior Data Scientist opportuniti
 B.S. in Statistics & Data Science | Minor in Digital Humanities  
 GPA: 3.82 | Class of 2025
 
-**UCLA Undergraduate Admission — Evaluation Assistant**  
+**Evaluation Assistant**, **UCLA Undergraduate Admission**  
 Experience evaluating institutional records, maintaining data accuracy, and handling confidential information under strict deadlines.
+
+**AI/ML Studio Fellow**, **[Saciva](https://namvien.netlify.app/projects/saciva.html)**  
+Contributed to university clustering and interactive maps that help international students compare local housing and networking options.
 
 ## Connect With Me
 
