@@ -14,14 +14,14 @@ Currently seeking entry-level Data Analyst and Junior Data Scientist opportuniti
 
 ## Featured Projects
 
-| Project | Key Findings & Outcomes | Tools |
+| Project | Finding and Recommendation | Tools |
 |---|---|---|
-| [A/B Testing: Conversion Rate Analysis](https://github.com/viennam33/ab-testing-conversion-analysis) | Analyzed 114,933 users, identified a 12.14% conversion lift, and detected a sample ratio mismatch requiring further investigation before deployment. | Python, SciPy, Statsmodels |
-| [Banking Transaction Analysis](https://github.com/viennam33/banking-transaction-analysis) | Built an ETL pipeline and analyzed $4.20M in transaction value to identify customer concentration, channel usage, and engagement opportunities. | Python, Pandas, NumPy |
-| [Customer Churn & Revenue Risk Analysis](https://github.com/viennam33/customer-churn-revenue-risk-analysis) | Analyzed 17K customers, identified $148K in churned monthly recurring revenue, and prioritized high-risk customer segments. | Excel, Power Query, DAX, Power BI |
-| [Uber Fare Prediction](https://github.com/viennam33/uber-fare-prediction) | Compared eight regression models and optimized LightGBM to achieve a test RMSE of 3.72. | Python, scikit-learn, XGBoost, LightGBM |
-| [Customer Retention vs. Acquisition](https://github.com/viennam33/customer-retention-vs-acquisition) | Analyzed approximately $30M in revenue and identified customer volume as the primary driver of revenue growth. | SQL, Databricks, Tableau |
-| [HR Analytics & Employee Attrition](https://github.com/viennam33/hr-analytics-employee-attrition) | Analyzed 1,470 employees and identified workforce segments associated with elevated attrition rates. | Power BI, Power Query, DAX |
+| [A/B Testing: Conversion Rate Analysis](https://github.com/viennam33/ab-testing-conversion-analysis) | Group B converted at 10.20% versus 9.10% for Group A, but traffic allocation missed the planned split.<br>**Recommendation:** Investigate the assignment imbalance before relying on the lift for rollout. | Python, SciPy, Statsmodels |
+| [Banking Transaction Analysis](https://github.com/viennam33/banking-transaction-analysis) | VIP and Large Business customers accounted for 55.6% of $4.20M in transaction value.<br>**Recommendation:** Pilot outreach in these segments’ preferred channels and track response. | Python, Pandas, NumPy |
+| [Customer Churn & Revenue Risk Analysis](https://github.com/viennam33/customer-churn-revenue-risk-analysis) | The Power BI dashboard surfaced $148K in monthly recurring revenue lost to churn.<br>**Recommendation:** Prioritize high-risk customers with the most recurring revenue at stake. | Excel, Power Query, DAX, Power BI |
+| [Customer Retention vs. Acquisition](https://github.com/viennam33/customer-retention-vs-acquisition) | Customer volume was the main driver of growth across roughly $30M in revenue.<br>**Recommendation:** Compare acquisition and retention costs per incremental customer before shifting budget. | SQL, Databricks, Tableau |
+| [HR Analytics & Employee Attrition](https://github.com/viennam33/hr-analytics-employee-attrition) | Attrition was 30.5% for employees who worked overtime versus 10.4% for those who did not.<br>**Recommendation:** Survey higher-attrition teams about workload and pilot retention measures based on feedback. | Power BI, Power Query, DAX |
+| [Uber Fare Prediction](https://github.com/viennam33/uber-fare-prediction) | Tuned LightGBM had the lowest test RMSE ($3.72) of eight models.<br>**Recommendation:** Use predicted fares as a pricing benchmark, then test whether adjustments improve revenue. | Python, scikit-learn, XGBoost, LightGBM |
 
 ### Additional Projects
 
