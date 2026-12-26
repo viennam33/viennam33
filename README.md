@@ -4,24 +4,24 @@
 
 UCLA Statistics & Data Science Graduate
 
-I use data analytics, statistical modeling, and business intelligence to solve business problems, uncover meaningful insights, and support evidence-based decisions.
+I start with the business decision, compare performance across relevant benchmarks and segments, validate data and assumptions, and translate findings into measurable recommendations using SQL, Python, and business intelligence.
 
 Previously an Evaluation Assistant at UCLA Undergraduate Admission, where I developed experience in data accuracy, quality assurance, and evaluating confidential institutional records.
 
-Based in Southern California · Open to Data Analyst, Business Intelligence Analyst, and Junior Data Scientist opportunities, including remote roles.
+Based in Southern California · Open to Data Analyst, Business Analyst, Business Intelligence Analyst, and Junior Data Scientist opportunities, including remote roles.
 
 **[Portfolio](https://namvien.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/namvien/) · [Résumé (PDF)](https://namvien.netlify.app/resume.pdf)**
 
 ## Featured Projects
 
-| Project | Key Finding | Tools |
+| Project | Key Finding & Decision | Tools |
 |---|---|---|
-| [Banking Transaction Analysis](https://github.com/viennam33/banking-transaction-analysis) | Analyzed **$4.20M** in transaction value through a validated ETL pipeline; VIP and Large Business customers contributed 55.6%. | Python, Pandas, Plotly |
-| [A/B Testing: Conversion Rate Analysis](https://github.com/viennam33/ab-testing-conversion-analysis) | Observed **12.14% relative conversion lift**, while identifying a sample ratio mismatch that requires investigation before rollout. | Python, SciPy, Statsmodels |
-| [Customer Churn & Revenue Risk Analysis](https://github.com/viennam33/customer-churn-revenue-risk-analysis) | Identified **$148K in churned monthly recurring revenue**, highlighting retention priorities. | Power BI, Power Query, DAX |
-| [Customer Retention vs. Acquisition](https://github.com/viennam33/customer-retention-vs-acquisition) | Identified customer volume as the primary growth driver across approximately **$30M in revenue**. | SQL, Databricks, Tableau |
-| [HR Analytics & Employee Attrition](https://github.com/viennam33/hr-analytics-employee-attrition) | Attrition was **30.5% with overtime vs. 10.4% without**, highlighting a potential retention priority. | Power BI, Power Query, DAX |
-| [Uber Fare Prediction](https://github.com/viennam33/uber-fare-prediction) | Compared eight models; tuned LightGBM achieved the lowest test RMSE of **$3.72**. | Python, LightGBM, scikit-learn |
+| [A/B Testing: Conversion Rate Analysis](https://github.com/viennam33/ab-testing-conversion-analysis) | Observed **12.14% relative conversion lift**, but detected statistically significant sample ratio mismatch; defer rollout until experiment validity is confirmed. | Python, SciPy, Statsmodels |
+| [Customer Churn & Revenue Risk Analysis](https://github.com/viennam33/customer-churn-revenue-risk-analysis) | Month-to-month customers had **20.6% churn** and accounted for ~53% of current monthly recurring revenue; prioritize testing retention offers. | Power BI, Power Query, DAX |
+| [Banking Transaction Analysis](https://github.com/viennam33/banking-transaction-analysis) | VIP and Large Business customers accounted for **55.6% of $4.20M** in transaction value; flagged sparse second-half data before interpreting trends. | Python, Pandas, Plotly |
+| [Customer Retention vs. Acquisition](https://github.com/viennam33/customer-retention-vs-acquisition) | New customers generated **~40% of revenue** while average spending stayed near $1,370 across segments; test incremental value from retention. | SQL, Databricks, Tableau |
+| [HR Analytics & Employee Attrition](https://github.com/viennam33/hr-analytics-employee-attrition) | Attrition was **30.5% with overtime vs. 10.4% without**; investigate workload and test targeted retention measures. | Power BI, Power Query, DAX |
+| [Uber Fare Prediction](https://github.com/viennam33/uber-fare-prediction) | Tuned LightGBM achieved **$3.72 test RMSE vs. $5.11** for linear regression; validate errors across trip segments before piloting. | Python, LightGBM, scikit-learn |
 
 [Explore all projects and case studies →](https://namvien.netlify.app/projects)
 
